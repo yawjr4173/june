@@ -1,0 +1,729 @@
+{
+  "conferences": [
+    {
+      "name": "ACC",
+      "teams": [
+        {
+          "name": "Boston College",
+          "abbreviation": "BC",
+          "mascot": "Eagles"
+        },
+        {
+          "name": "California",
+          "abbreviation": "CAL",
+          "mascot": "Bears"
+        },
+        {
+          "name": "Clemson",
+          "abbreviation": "CLEM",
+          "mascot": "Tigers"
+        },
+        {
+          "name": "Duke",
+          "abbreviation": "DUKE",
+          "mascot": "Blue Devils"
+        },
+        {
+          "name": "Florida State",
+          "abbreviation": "FSU",
+          "mascot": "Seminoles"
+        },
+        {
+          "name": "Georgia Tech",
+          "abbreviation": "GT",
+          "mascot": "Yellow Jackets"
+        },
+        {
+          "name": "Louisville",
+          "abbreviation": "LOU",
+          "mascot": "Cardinals"
+        },
+        {
+          "name": "Miami (FL)",
+          "abbreviation": "MIA",
+          "mascot": "Hurricanes"
+        },
+        {
+          "name": "NC State",
+          "abbreviation": "NCST",
+          "mascot": "Wolfpack"
+        },
+        {
+          "name": "North Carolina",
+          "abbreviation": "UNC",
+          "mascot": "Tar Heels"
+        },
+        {
+          "name": "Pittsburgh",
+          "abbreviation": "PITT",
+          "mascot": "Panthers"
+        },
+        {
+          "name": "SMU",
+          "abbreviation": "SMU",
+          "mascot": "Mustangs"
+        },
+        {
+          "name": "Stanford",
+          "abbreviation": "STAN",
+          "mascot": "Cardinal"
+        },
+        {
+          "name": "Syracuse",
+          "abbreviation": "SYR",
+          "mascot": "Orange"
+        },
+        {
+          "name": "Virginia",
+          "abbreviation": "UVA",
+          "mascot": "Cavaliers"
+        },
+        {
+          "name": "Virginia Tech",
+          "abbreviation": "VT",
+          "mascot": "Hokies"
+        },
+        {
+          "name": "Wake Forest",
+          "abbreviation": "WF",
+          "mascot": "Demon Deacons"
+        }
+      ]
+    },
+    {
+      "name": "American",
+      "teams": [
+        {
+          "name": "Army",
+          "abbreviation": "ARMY",
+          "mascot": "Black Knights"
+        },
+        {
+          "name": "Charlotte",
+          "abbreviation": "CHA",
+          "mascot": "49ers"
+        },
+        {
+          "name": "East Carolina",
+          "abbreviation": "ECU",
+          "mascot": "Pirates"
+        },
+        {
+          "name": "Florida Atlantic",
+          "abbreviation": "FAU",
+          "mascot": "Owls"
+        },
+        {
+          "name": "Memphis",
+          "abbreviation": "MEM",
+          "mascot": "Tigers"
+        },
+        {
+          "name": "Navy",
+          "abbreviation": "NAVY",
+          "mascot": "Midshipmen"
+        },
+        {
+          "name": "North Texas",
+          "abbreviation": "UNT",
+          "mascot": "Mean Green"
+        },
+        {
+          "name": "Rice",
+          "abbreviation": "RICE",
+          "mascot": "Owls"
+        },
+        {
+          "name": "South Florida",
+          "abbreviation": "USF",
+          "mascot": "Bulls"
+        },
+        {
+          "name": "Temple",
+          "abbreviation": "TEM",
+          "mascot": "Owls"
+        },
+        {
+          "name": "Tulane",
+          "abbreviation": "TUL",
+          "mascot": "Green Wave"
+        },
+        {
+          "name": "Tulsa",
+          "abbreviation": "TULSA",
+          "mascot": "Golden Hurricane"
+        },
+        {
+          "name": "UAB",
+          "abbreviation": "UAB",
+          "mascot": "Blazers"
+        },
+        {
+          "name": "UTSA",
+          "abbreviation": "UTSA",
+          "mascot": "Roadrunners"
+        }
+      ]
+    },
+    {
+      "name": "Big 12",
+      "teams": [
+        {
+          "name": "Arizona State",
+          "abbreviation": "ASU",
+          "mascot": "Sun Devils"
+        },
+        {
+          "name": "Arizona",
+          "abbreviation": "ARIZ",
+          "mascot": "Wildcats"
+        },
+        {
+          "name": "BYU",
+          "abbreviation": "BYU",
+          "mascot": "Cougars"
+        },
+        {
+          "name": "Baylor",
+          "abbreviation": "BU",
+          "mascot": "Bears"
+        },
+        {
+          "name": "Cincinnati",
+          "abbreviation": "CIN",
+          "mascot": "Bearcats"
+        },
+        {
+          "name": "Colorado",
+          "abbreviation": "COLO",
+          "mascot": "Buffaloes"
+        },
+        {
+          "name": "Houston",
+          "abbreviation": "HOU",
+          "mascot": "Cougars"
+        },
+        {
+          "name": "Iowa State",
+          "abbreviation": "ISU",
+          "mascot": "Cyclones"
+        },
+        {
+          "name": "Kansas",
+          "abbreviation": "KU",
+          "mascot": "Jayhawks"
+        },
+        {
+          "name": "Kansas State",
+          "abbreviation": "KSU",
+          "mascot": "Wildcats"
+        },
+        {
+          "name": "Oklahoma State",
+          "abbreviation": "OKST",
+          "mascot": "Cowboys"
+        },
+        {
+          "name": "TCU",
+          "abbreviation": "TCU",
+          "mascot": "Horned Frogs"
+        },
+        {
+          "name": "Texas Tech",
+          "abbreviation": "TTU",
+          "mascot": "Red Raiders"
+        },
+        {
+          "name": "UCF",
+          "abbreviation": "UCF",
+          "mascot": "Knights"
+        },
+        {
+          "name": "Utah",
+          "abbreviation": "UTAH",
+          "mascot": "Utes"
+        },
+        {
+          "name": "West Virginia",
+          "abbreviation": "WVU",
+          "mascot": "Mountaineers"
+        }
+      ]
+    },
+    {
+      "name": "Big Ten",
+      "teams": [
+        {
+          "name": "Illinois",
+          "abbreviation": "ILL",
+          "mascot": "Fighting Illini"
+        },
+        {
+          "name": "Indiana",
+          "abbreviation": "IND",
+          "mascot": "Hoosiers"
+        },
+        {
+          "name": "Iowa",
+          "abbreviation": "IOWA",
+          "mascot": "Hawkeyes"
+        },
+        {
+          "name": "Maryland",
+          "abbreviation": "MD",
+          "mascot": "Terrapins"
+        },
+        {
+          "name": "Michigan",
+          "abbreviation": "MICH",
+          "mascot": "Wolverines"
+        },
+        {
+          "name": "Michigan State",
+          "abbreviation": "MSU",
+          "mascot": "Spartans"
+        },
+        {
+          "name": "Minnesota",
+          "abbreviation": "MINN",
+          "mascot": "Golden Gophers"
+        },
+        {
+          "name": "Nebraska",
+          "abbreviation": "NEB",
+          "mascot": "Cornhuskers"
+        },
+        {
+          "name": "Northwestern",
+          "abbreviation": "NW",
+          "mascot": "Wildcats"
+        },
+        {
+          "name": "Ohio State",
+          "abbreviation": "OSU",
+          "mascot": "Buckeyes"
+        },
+        {
+          "name": "Penn State",
+          "abbreviation": "PSU",
+          "mascot": "Nittany Lions"
+        },
+        {
+          "name": "Rutgers",
+          "abbreviation": "RUTG",
+          "mascot": "Scarlet Knights"
+        },
+        {
+          "name": "UCLA",
+          "abbreviation": "UCLA",
+          "mascot": "Bruins"
+        },
+        {
+          "name": "USC",
+          "abbreviation": "USC",
+          "mascot": "Trojans"
+        },
+        {
+          "name": "Washington",
+          "abbreviation": "WASH",
+          "mascot": "Huskies"
+        },
+        {
+          "name": "Wisconsin",
+          "abbreviation": "WISC",
+          "mascot": "Badgers"
+        }
+      ]
+    },
+    {
+      "name": "C-USA",
+      "teams": [
+        {
+          "name": "Delaware",
+          "abbreviation": "DEL",
+          "mascot": "Blue Hens"
+        },
+        {
+          "name": "FIU",
+          "abbreviation": "FIU",
+          "mascot": "Panthers"
+        },
+        {
+          "name": "Jacksonville State",
+          "abbreviation": "JSU",
+          "mascot": "Gamecocks"
+        },
+        {
+          "name": "Kennesaw State",
+          "abbreviation": "KSU",
+          "mascot": "Owls"
+        },
+        {
+          "name": "Liberty",
+          "abbreviation": "LIB",
+          "mascot": "Flames"
+        },
+        {
+          "name": "Louisiana Tech",
+          "abbreviation": "LAT",
+          "mascot": "Bulldogs"
+        },
+        {
+          "name": "Middle Tennessee",
+          "abbreviation": "MTSU",
+          "mascot": "Blue Raiders"
+        },
+        {
+          "name": "Missouri State",
+          "abbreviation": "MSU",
+          "mascot": "Bears"
+        },
+        {
+          "name": "New Mexico State",
+          "abbreviation": "NMSU",
+          "mascot": "Aggies"
+        },
+        {
+          "name": "Sam Houston",
+          "abbreviation": "SHSU",
+          "mascot": "Bearkats"
+        },
+        {
+          "name": "UTEP",
+          "abbreviation": "UTEP",
+          "mascot": "Miners"
+        },
+        {
+          "name": "WKU",
+          "abbreviation": "WKU",
+          "mascot": "Hilltoppers"
+        }
+      ]
+    },
+    {
+      "name": "MAC",
+      "teams": [
+        {
+          "name": "Akron",
+          "abbreviation": "AKRON",
+          "mascot": "Zips"
+        },
+        {
+          "name": "Ball State",
+          "abbreviation": "BALL",
+          "mascot": "Cardinals"
+        },
+        {
+          "name": "Bowling Green",
+          "abbreviation": "BGSU",
+          "mascot": "Falcons"
+        },
+        {
+          "name": "Buffalo",
+          "abbreviation": "BUFF",
+          "mascot": "Bulls"
+        },
+        {
+          "name": "Central Michigan",
+          "abbreviation": "CMU",
+          "mascot": "Chippewas"
+        },
+        {
+          "name": "Eastern Michigan",
+          "abbreviation": "EMU",
+          "mascot": "Eagles"
+        },
+        {
+          "name": "Kent State",
+          "abbreviation": "KENT",
+          "mascot": "Golden Flashes"
+        },
+        {
+          "name": "Massachusetts",
+          "abbreviation": "UMASS",
+          "mascot": "Minutemen"
+        },
+        {
+          "name": "Miami (OH)",
+          "abbreviation": "MIAO",
+          "mascot": "RedHawks"
+        },
+        {
+          "name": "Northern Illinois",
+          "abbreviation": "NIU",
+          "mascot": "Huskies"
+        },
+        {
+          "name": "Ohio",
+          "abbreviation": "OHIO",
+          "mascot": "Bobcats"
+        },
+        {
+          "name": "Toledo",
+          "abbreviation": "TOL",
+          "mascot": "Rockets"
+        },
+        {
+          "name": "Western Michigan",
+          "abbreviation": "WMU",
+          "mascot": "Broncos"
+        }
+      ]
+    },
+    {
+      "name": "Mountain West",
+      "teams": [
+        {
+          "name": "Air Force",
+          "abbreviation": "AF",
+          "mascot": "Falcons"
+        },
+        {
+          "name": "Boise State",
+          "abbreviation": "BSU",
+          "mascot": "Broncos"
+        },
+        {
+          "name": "Colorado State",
+          "abbreviation": "CSU",
+          "mascot": "Rams"
+        },
+        {
+          "name": "Fresno State",
+          "abbreviation": "FRES",
+          "mascot": "Bulldogs"
+        },
+        {
+          "name": "Hawaii",
+          "abbreviation": "HAW",
+          "mascot": "Rainbow Warriors"
+        },
+        {
+          "name": "Nevada",
+          "abbreviation": "NEV",
+          "mascot": "Wolf Pack"
+        },
+        {
+          "name": "New Mexico",
+          "abbreviation": "NM",
+          "mascot": "Lobos"
+        },
+        {
+          "name": "San Diego State",
+          "abbreviation": "SDSU",
+          "mascot": "Aztecs"
+        },
+        {
+          "name": "San Jose State",
+          "abbreviation": "SJSU",
+          "mascot": "Spartans"
+        },
+        {
+          "name": "UNLV",
+          "abbreviation": "UNLV",
+          "mascot": "Rebels"
+        },
+        {
+          "name": "Utah State",
+          "abbreviation": "USU",
+          "mascot": "Aggies"
+        },
+        {
+          "name": "Wyoming",
+          "abbreviation": "WYO",
+          "mascot": "Cowboys"
+        }
+      ]
+    },
+    {
+      "name": "Pac-12",
+      "teams": [
+        {
+          "name": "Oregon State",
+          "abbreviation": "ORST",
+          "mascot": "Beavers"
+        },
+        {
+          "name": "Washington State",
+          "abbreviation": "WSU",
+          "mascot": "Cougars"
+        }
+      ]
+    },
+    {
+      "name": "SEC",
+      "teams": [
+        {
+          "name": "Alabama",
+          "abbreviation": "ALA",
+          "mascot": "Crimson Tide"
+        },
+        {
+          "name": "Arkansas",
+          "abbreviation": "ARK",
+          "mascot": "Razorbacks"
+        },
+        {
+          "name": "Auburn",
+          "abbreviation": "AUB",
+          "mascot": "Tigers"
+        },
+        {
+          "name": "Florida",
+          "abbreviation": "FLA",
+          "mascot": "Gators"
+        },
+        {
+          "name": "Georgia",
+          "abbreviation": "UGA",
+          "mascot": "Bulldogs"
+        },
+        {
+          "name": "Kentucky",
+          "abbreviation": "UK",
+          "mascot": "Wildcats"
+        },
+        {
+          "name": "LSU",
+          "abbreviation": "LSU",
+          "mascot": "Tigers"
+        },
+        {
+          "name": "Mississippi State",
+          "abbreviation": "MSST",
+          "mascot": "Bulldogs"
+        },
+        {
+          "name": "Missouri",
+          "abbreviation": "MIZZ",
+          "mascot": "Tigers"
+        },
+        {
+          "name": "Oklahoma",
+          "abbreviation": "OKLA",
+          "mascot": "Sooners"
+        },
+        {
+          "name": "Ole Miss",
+          "abbreviation": "MISS",
+          "mascot": "Rebels"
+        },
+        {
+          "name": "South Carolina",
+          "abbreviation": "SC",
+          "mascot": "Gamecocks"
+        },
+        {
+          "name": "Tennessee",
+          "abbreviation": "TENN",
+          "mascot": "Volunteers"
+        },
+        {
+          "name": "Texas",
+          "abbreviation": "TEX",
+          "mascot": "Longhorns"
+        },
+        {
+          "name": "Texas A&M",
+          "abbreviation": "TAMU",
+          "mascot": "Aggies"
+        },
+        {
+          "name": "Vanderbilt",
+          "abbreviation": "VAND",
+          "mascot": "Commodores"
+        }
+      ]
+    },
+    {
+      "name": "Sun Belt",
+      "teams": [
+        {
+          "name": "Appalachian State",
+          "abbreviation": "APP",
+          "mascot": "Mountaineers"
+        },
+        {
+          "name": "Arkansas State",
+          "abbreviation": "ARKST",
+          "mascot": "Red Wolves"
+        },
+        {
+          "name": "Coastal Carolina",
+          "abbreviation": "CCU",
+          "mascot": "Chanticleers"
+        },
+        {
+          "name": "Georgia Southern",
+          "abbreviation": "GS",
+          "mascot": "Eagles"
+        },
+        {
+          "name": "Georgia State",
+          "abbreviation": "GAST",
+          "mascot": "Panthers"
+        },
+        {
+          "name": "James Madison",
+          "abbreviation": "JMU",
+          "mascot": "Dukes"
+        },
+        {
+          "name": "Louisiana",
+          "abbreviation": "LA",
+          "mascot": "Ragin\u2019 Cajuns"
+        },
+        {
+          "name": "Marshall",
+          "abbreviation": "MAR",
+          "mascot": "Thundering Herd"
+        },
+        {
+          "name": "Old Dominion",
+          "abbreviation": "ODU",
+          "mascot": "Monarchs"
+        },
+        {
+          "name": "South Alabama",
+          "abbreviation": "USA",
+          "mascot": "Jaguars"
+        },
+        {
+          "name": "Southern Miss",
+          "abbreviation": "USM",
+          "mascot": "Golden Eagles"
+        },
+        {
+          "name": "Texas State",
+          "abbreviation": "TXST",
+          "mascot": "Bobcats"
+        },
+        {
+          "name": "Troy",
+          "abbreviation": "TROY",
+          "mascot": "Trojans"
+        },
+        {
+          "name": "UL Monroe",
+          "abbreviation": "ULM",
+          "mascot": "Warhawks"
+        }
+      ]
+    },
+    {
+      "name": "Independents",
+      "teams": [
+        {
+          "name": "Notre Dame",
+          "abbreviation": "ND",
+          "mascot": "Fighting Irish"
+        },
+        {
+          "name": "UConn",
+          "abbreviation": "UCONN",
+          "mascot": "Huskies"
+        }
+      ]
+    }
+  ]
+}
